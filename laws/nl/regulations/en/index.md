@@ -215,6 +215,7 @@
 * [Evacuated Communities, 1974 Confirmation Order](NLR-14-16.md) - Newfoundland and Labrador regulation, NLR 14/16.
 * [Executive Council Notice, 2025](NLR-18-25.md) - Newfoundland and Labrador regulation, NLR 18/25.
 * [Fair Registration Practices Regulations](NLR-74-25.md) - Newfoundland and Labrador regulation, NLR 74/25.
+* [Family Affordability Benefit Regulations](NLR-56-26.md) - Newfoundland and Labrador regulation, NLR 56/26.
 * [Family Division Judicial Area Regulations](NLR-29-10.md) - Newfoundland and Labrador regulation, NLR 29/10.
 * [Fault Determination Regulations](NLR-57-19.md) - Newfoundland and Labrador regulation, NLR 57/19.
 * [Feasibility Report and Assessment Report Regulations](NLR-90-24.md) - Newfoundland and Labrador regulation, NLR 90/24.
