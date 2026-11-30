@@ -71,7 +71,7 @@
 * [Alberta Oat Growers Commission Regulation](Alta-Reg-138-2012.md) - Alberta regulation, Alta Reg 138/2012.
 * [Alberta Oil Sands Resource Credit Regulation](Alta-Reg-27-2025.md) - Alberta regulation, Alta Reg 27/2025.
 * [Alberta Peace Region Forage Seed Growers Commission Regulation](Alta-Reg-117-2004.md) - Alberta regulation, Alta Reg 117/2004.
-* [Alberta Peace Region Forage Seed Growers Plan Regulation](Alta-Reg-91-2004.md) - Alberta regulation, Alta Reg 91/2004.
+* [Alberta Peace Region Forage Seed Growers Plan Regulation](Alta-Reg-285-2026.md) - Alberta regulation, Alta Reg 285/2026.
 * [Alberta Pork Producers Development Corporation Federal Authorization Order](Alta-Reg-208-2002.md) - Alberta regulation, Alta Reg 208/2002.
 * [Alberta Pork Producers' Commission Regulation](Alta-Reg-69-2015.md) - Alberta regulation, Alta Reg 69/2015.
 * [Alberta Pork Producers' Plan Regulation](Alta-Reg-219-2001.md) - Alberta regulation, Alta Reg 219/2001.

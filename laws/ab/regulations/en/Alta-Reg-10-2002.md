@@ -2,30 +2,30 @@
 type: "Regulation"
 title: "Corporate Registry Document Handling Procedures Regulation"
 description: "Alberta regulation, Alta Reg 10/2002."
-resource: "https://kings-printer.alberta.ca/1266.cfm?page=2002_010.cfm&leg_type=Regs&isbncln=9780779863983&display=html"
+resource: "https://kings-printer.alberta.ca/1266.cfm?page=2002_010.cfm&leg_type=Regs&isbncln=9780779865505&display=html"
 tags: ["ab", "regulation", "en"]
 jurisdiction: "ab"
 language: "en"
 citation: "Alta Reg 10/2002"
-document_date: "2026-10-01"
+document_date: "2026-11-09"
 upstream_license: "Users are responsible for identifying and complying with all legal restrictions on the reproduction or publication of these documents, including any valid license terms, publication bans, statutory anonymity requirements, and privacy obligations. License from upstream source: https://kings-printer.alberta.ca/copyright.cfm; Archived (as of 6 November 2026): https://perma.cc/7GUJ-2NNL; Note: © Alberta King's Printer. Source: Alberta King's Printer Laws Online catalogue (https://kings-printer.alberta.ca). This reproduction of Alberta regulations is not an official version and has not been made in affiliation with or with the endorsement of the Government of Alberta. The official Statutes and Regulations should be consulted for all purposes of interpreting and applying the law."
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:29:41Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:29:34Z }
 sources:
   - id: "official"
-    resource: "https://kings-printer.alberta.ca/1266.cfm?page=2002_010.cfm&leg_type=Regs&isbncln=9780779863983&display=html"
+    resource: "https://kings-printer.alberta.ca/1266.cfm?page=2002_010.cfm&leg_type=Regs&isbncln=9780779865505&display=html"
     title: "Alberta King's Printer: official text"
     author: "org:ab-government"
   - id: "a2aj"
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/REGULATIONS-AB/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:29:41Z"
+    last_modified: "2026-11-28T11:29:34Z"
 ---
 
 # Corporate Registry Document Handling Procedures Regulation
 
-> **Unofficial version, for personal and non-commercial use only.** © Alberta King's Printer. Not endorsed by or affiliated with the Government of Alberta. Text obtained from the [official source](https://kings-printer.alberta.ca/1266.cfm?page=2002_010.cfm&leg_type=Regs&isbncln=9780779863983&display=html) via the [A2AJ Canadian Laws dataset](https://huggingface.co/datasets/a2aj/canadian-laws). Always check the official version before relying on it.
+> **Unofficial version, for personal and non-commercial use only.** © Alberta King's Printer. Not endorsed by or affiliated with the Government of Alberta. Text obtained from the [official source](https://kings-printer.alberta.ca/1266.cfm?page=2002_010.cfm&leg_type=Regs&isbncln=9780779865505&display=html) via the [A2AJ Canadian Laws dataset](https://huggingface.co/datasets/a2aj/canadian-laws). Always check the official version before relying on it.
 
 Alta Reg 10/2002
 
@@ -39,27 +39,31 @@ Schedule
 
 (a) “accredited person” means a person accredited under section 6(4);
 
-(b) “authorized representative” means a person who, under any enactment under which the Corporate Registry operates or carries out duties or functions or under any court order, is authorized or required to sign and send to the Registrar, either on the person’s own behalf or on behalf of a corporation, firm or other legal entity, a designated document;
+(b) “authorized representative” means a person who, under any enactment under which the Corporate Registry operates or carries out duties or functions or under any court order, is authorized or required to sign and send to the Registrar, either on the person’s own behalf or on behalf of a corporation, firm or other legal entity, a corporate designated document or non-profit designated document, as applicable;
 
 (c) “body corporate” and “corporation” have the same meanings that they have in the Business Corporations Act ;
 
-(d) “Corporate Registry” means the document and information recording system maintained by the Registrar under which the Registrar maintains documents and information under the Business Corporations Act , the Partnership Act and any other enactment under which the Registrar carries out duties or functions;
+(c.1) “corporate designated document” means a designated document within the meaning of section 7 of Schedule 12 under the Business Corporations Act , the Partnership Act or any other enactment that provides for the incorporation of for-profit organizations, and includes any attachment to the corporate designated document that is capable of being transmitted;
 
-(e) “designated document” means a designated document within the meaning of section 7 of Schedule 12, and includes any attachment to such a designated document that is capable of being transmitted;
+(d) “Corporate Registry” means the document and information recording system maintained by the Registrar under which the Registrar maintains documents and information under the Business Corporations Act , the Companies Act , the Partnership Act , the Religious Societies’ Land Act , the Societies Act and any other enactment under which the Registrar carries out duties or functions;
+
+(e) repealed AR 274/2026 s2;
 
 (f) “electronic access agreement” means,
 
-(i) in the case of a person who is a registry agent, a registry agent agreement entered into under section 3 of Schedule 12 between the registry agent and the Minister, and
+(i) in the case of a person who is a registry agent, a registry agent agreement entered into under section 3 of Schedule 12 between the registry agent and the Minister addressing corporate designated documents and non-profit designated documents, and
 
-(ii) in the case of any other person, an agreement entered into under section 6 of Schedule 12 between the person and the Minister,
+(ii) in the case of any other person, an agreement entered into under section 6 of Schedule 12 between the person and the Minister addressing corporate designated documents,
 
 under which the person is provided electronic access to the Corporate Registry database and is authorized to transmit under this Regulation and the terms of the agreement;
 
-(g) “field” means a space, in a designated document, in which a particular type of information is entered;
+(g) “field” means a space, in a corporate designated document or non-profit designated document, in which a particular type of information is entered;
 
 (h) “information” includes data in an electronic format;
 
-(i) “NUANS report” means a Newly Upgraded Automated Name Search Report referred to in the Business Corporations Regulation (AR 118/2000);
+(h.1) “non-profit designated document” means a designated document within the meaning of section 7 of Schedule 12 under the Companies Act , the Religious Societies’ Land Act , the Societies Act or any other enactment that provides for the incorporation of non-profit organizations, and includes any attachment to the non-profit designated document that is capable of being transmitted;
+
+(i) “NUANS report” means a Newly Upgraded Automated Name Search Report referred to in the Business Corporations Regulation (AR 118/2000), Companies Regulation (AR 119/2000), Religious Societies’ Land Regulation (AR 169/2000) or Societies Regulation (AR 122/2000), as applicable;
 
 (j) “Registrar” means the Registrar as defined in the Business Corporations Act ;
 
@@ -67,11 +71,11 @@ under which the person is provided electronic access to the Corporate Registry d
 
 (l) “service provider” means a person who has entered into an electronic access agreement under which that person is authorized to transmit.
 
-(2) Any reference in this Regulation to “transmit”, “transmitted” or “transmittal” is to be taken to refer to the sending by a service provider of a designated document to the Registrar, using electronic means and format and completed in such manner as the Registrar requires, in order to effect a registration or a filing in the Corporate Registry.
+(2) Any reference in this Regulation to “transmit”, “transmitted” or “transmittal” is to be taken to refer to the sending to the Registrar by a service provider of a corporate designated document or by a registry agent of a non-profit designated document, using electronic means and format and completed in such manner as the Registrar requires, in order to effect a registration or a filing in the Corporate Registry.
 
 (3) Any reference in this Regulation to the official records of the Corporate Registry includes the electronic database and the microfilmed documents of the Corporate Registry.
 
-(4) Any reference in this Regulation to the authorizing of a designated document is to be taken to refer to the document’s being authorized for processing within the meaning of section 7(1)(f) of Schedule 12.
+(4) Any reference in this Regulation to the authorizing of a corporate designated document or non-profit designated document is to be taken to refer to the document’s being authorized for processing within the meaning of section 7(1)(f) of Schedule 12.
 
 ### Designation of registry
 
@@ -81,21 +85,27 @@ under which the person is provided electronic access to the Corporate Registry d
 
 ### Effective date of designated document designation
 
-3 Where the Registrar, under section 7(2) of Schedule 12, designates a document or information or any class of documents or information as a designated document, the Registrar shall also specify the date on which the designation becomes effective.
+3 Where the Registrar, under section 7(2) of Schedule 12, designates a document or information or any class of documents or information as a corporate designated document or non-profit designated document, the Registrar shall also specify the date on which the designation becomes effective.
 
 ### Classification of designated documents
 
-4 The Registrar shall classify each designated document as either a level 1, a level 2 or a level 3 designated document.
+4 The Registrar shall classify each corporate designated document and each non-profit designated document as a level 1, level 2 or level 3 corporate designated document or non-profit designated document, as applicable.
 
 ### Scope of authority of accredited persons
 
-5 (1) In order for designated documents to be authorized, the Registrar may designate an accredited person as being either a level 1, a level 2 or a level 3 accredited person.
+5 (1) In order for a corporate designated document or non-profit designated document to be authorized, the Registrar may designate an accredited person as being a level 1, level 2 or level 3 accredited person.
 
-(2) A level 3 accredited person may authorize a designated document classified by the Registrar as a level 1, level 2 or level 3 designated document.
+(2) A level 3 accredited person may authorize a corporate designated document classified by the Registrar as a level 1, level 2 or level 3 corporate designated document.
 
-(3) A level 2 accredited person may only authorize a designated document classified by the Registrar as a level 1 or level 2 designated document.
+(3) A level 2 accredited person may only authorize a corporate designated document classified by the Registrar as a level 1 or level 2 corporate designated document.
 
-(4) A level 1 accredited person may only authorize a designated document classified by the Registrar as a level 1 designated document.
+(4) A level 1 accredited person may only authorize a corporate designated document classified by the Registrar as a level 1 corporate designated document.
+
+(5) A level 3 accredited person who is a director, officer or shareholder of a registry agent, or a person employed or contracted by a registry agent, may authorize a non-profit designated document classified by the Registrar as a level 1, level 2 or level 3 non-profit designated document.
+
+(6) A level 2 accredited person who is a director, officer or shareholder of a registry agent, or a person employed or contracted by a registry agent, may only authorize a non-profit designated document classified by the Registrar as a level 1 or level 2 non-profit designated document.
+
+(7) A level 1 accredited person who is a director, officer or shareholder of a registry agent, or a person employed or contracted by a registry agent, may only authorize a non-profit designated document classified by the Registrar as a level 1 non-profit designated document.
 
 ### Accreditation as accredited persons
 
@@ -125,9 +135,11 @@ under which the person is provided electronic access to the Corporate Registry d
 
 (ii) the accredited person’s level of accreditation,
 
-(iii) the accredited person’s ID code assigned, and
+(iii) the accredited person’s ID code assigned,
 
-(iv) the designated documents that are of the level of classification for which the person is accredited to authorize.
+(iv) the corporate designated documents that are of the level of classification for which the person is accredited to authorize, and
+
+(v) the non-profit designated documents that are of the level of classification for which the person is accredited to authorize.
 
 (6) Any process under which a person is accredited, including any training that is provided by the Registrar or any person on behalf of the Registrar, is provided to or in respect of the accreditation solely for the purpose of ensuring that the appropriate functions and procedures respecting document authorization for the Corporate Registry are carried out, and not for the purpose of training persons to provide legal advice or other services to the public.
 
@@ -135,7 +147,7 @@ under which the person is provided electronic access to the Corporate Registry d
 
 7 An accredited person shall not directly or indirectly
 
-(a) permit a service provider or any other person to use the accredited person’s ID code unless that accredited person has examined and authorized the designated document, or
+(a) permit a service provider or any other person to use the accredited person’s ID code unless that accredited person has examined and authorized the corporate designated document or non-profit designated document, as the case may be, or
 
 (b) provide such information to another person as constitutes the giving of legal advice to the public.
 
@@ -149,7 +161,7 @@ under which the person is provided electronic access to the Corporate Registry d
 
 (c) has been inactive in carrying out any duties or functions under section 7 of Schedule 12 or this Regulation,
 
-(d) has engaged in only limited activities in carrying out any duties or functions under section 7 of Schedule 12 or this Regulation with respect to designated documents that are of the level of classification for which the person is accredited to authorize, or
+(d) has engaged in only limited activities in carrying out any duties or functions under section 7 of Schedule 12 or this Regulation with respect to corporate designated documents or non-profit designated documents that are of a type and level of classification for which the person is accredited to authorize, or
 
 (e) has engaged in activities that are harmful to the operation or reputation of the Corporate Registry or the Registrar.
 
@@ -159,7 +171,7 @@ under which the person is provided electronic access to the Corporate Registry d
 
 (a) has been inactive in carrying out any duties or functions under section 7 of Schedule 12 or this Regulation, or
 
-(b) has engaged in only limited activities in carrying out any duties or functions under section 7 of Schedule 12 or this Regulation with respect to designated documents that are of the level of classification for which the person is accredited to authorize.
+(b) has engaged in only limited activities in carrying out any duties or functions under section 7 of Schedule 12 or this Regulation with respect to corporate designated documents or non-profit designated documents that are of a type and level of classification for which the person is accredited to authorize.
 
 ### Audits and reviews
 
@@ -195,11 +207,11 @@ under which the person is provided electronic access to the Corporate Registry d
 
 (i) the service provider making the transmittal, and
 
-(ii) the accredited person who authorized the designated document that is the subject of the transmittal,
+(ii) the accredited person who authorized the corporate designated document or non-profit designated document, as applicable, that is the subject of the transmittal,
 
 and
 
-(b) to ensure that the accredited person is accredited to authorize the designated document that is the subject of the transmittal.
+(b) to ensure that the accredited person is accredited to authorize the corporate designated document or non-profit designated document, as applicable, that is the subject of the transmittal.
 
 (2) The use of a service provider’s ID code and of an accredited person’s ID code in a transmittal has the same force as if the service provider and the accredited person had signed a paper document that contained the information transmitted.
 
@@ -213,17 +225,17 @@ and
 
 ## Part 2 Document Handling Procedures and Searches
 
-### Transmittance of designated documents
+### Transmittance of corporate designated documents
 
-17 (1) Where designated documents are required or permitted by or under the Business Corporations Act or the Partnership Act to be registered or filed with or sent or delivered to the Registrar, those designated documents must be so registered, filed, sent or delivered by being transmitted.
+17 (1) Where corporate designated documents are required or permitted, by or under the Business Corporations Act , the Partnership Act or any other enactment that provides for the incorporation of for-profit organizations, to be registered, filed with, sent or delivered to the Registrar, those corporate designated documents must be so registered, filed, sent or delivered by transmitting the corporate designated documents.
 
-(2) A designated document that is transmitted
+(2) A corporate designated document referred to in subsection (1) must
 
-(a) must be transmitted in the manner and form established by the Registrar, and
+(a) be transmitted in the manner and form established by the Registrar, and
 
-(b) must contain the information that is required by the Registrar and is relevant to the purpose for which the designated document is transmitted.
+(b) contain the information that is required by the Registrar and is relevant to the purpose for which the corporate designated document is transmitted.
 
-(3) Without restricting the generality of subsection (2)(b), the Registrar may require the provision of the following information in a designated document under the Business Corporations Act so far as is applicable:
+(3) Without restricting the generality of subsection (2)(b), the Registrar may require the provision of the following information in a corporate designated document under the Business Corporations Act so far as is applicable:
 
 (a) in respect of a director, the full name and address, the appointment and cessation dates and the residency status;
 
@@ -231,41 +243,85 @@ and
 
 (c) the full name and address, the appointment and cessation dates and the occupation of the person who will keep the records of a corporation after its dissolution;
 
-(d) the full name and address, the firm name and the appointment and cessation dates of the attorney for service as defined in section 276(b) of the Business Corporations Act , for a body corporate;
+(d) the full name, address and email address and the appointment and cessation dates of the agent for service and the alternative agent for service appointed under sections 20.1, 20.2 and 288 of the Business Corporations Act ;
 
-(e) the full name and address of the person requesting continuance of a corporation;
+(e) the full name, address and email address of the person requesting continuance of a corporation;
 
-(f) the full name and address of the person requesting revival of a corporation, the relationship of the person to the corporation and the reason that revival is requested.
+(f) the full name, address and email address of the person requesting revival of a corporation, the relationship of the person to the corporation and the reason that revival is requested.
+
+### Transmittance of non-profit designated documents
+
+17.1 (1) Where non-profit designated documents are required or permitted, by or under the Companies Act , the Religious Societies’ Land Act , the Societies Act or any other enactment that provides for the incorporation of non-profit organizations, to be registered, filed with, sent or delivered to the Registrar, those non-profit designated documents must be so registered, filed, sent or delivered by transmitting the non-profit designated documents.
+
+(2) A non-profit designated document referred to in subsection (1) must
+
+(a) be transmitted in the manner and form established by the Registrar, and
+
+(b) contain the information that is required by the Registrar and is relevant to the purpose for which the non-profit designated document is transmitted.
+
+(3) Without restricting the generality of subsection (2)(b), the Registrar may require the provision of the following information in a non-profit designated document under the Companies Act , the Religious Societies’ Land Act , the Societies Act or any other enactment that provides for the incorporation of non-profit organizations, so far as is applicable:
+
+(a) under the Companies Act ,
+
+(i) in respect of a director, the full name and address and the appointment and cessation dates,
+
+(ii) in respect of a shareholder, the full name and address and the shareholding particulars,
+
+(iii) the full name and address, the appointment and cessation dates and the occupation of the person who will keep the records of a company after its dissolution,
+
+(iv) the full name, address and email address of the person requesting revival of a company, the relationship of the person to the company and the reason that revival is requested, and
+
+(v) the full name, address and email address and the appointment and cessation dates of the agent for service and the alternative agent for service appointed under sections 29.1 and 29.2 of the Companies Act ;
+
+(b) under the Religious Societies’ Land Act ,
+
+(i) in respect of a director and officer, the full name and address and the appointment and cessation dates, and
+
+(ii) the full name, address and email address of the person requesting revival of a society, the relationship of the person to the society and the reason that revival is requested;
+
+(c) under the Societies Act ,
+
+(i) in respect of a director and officer, the full name and address and the appointment and cessation dates,
+
+(ii) the full name and address, the appointment and cessation dates and the occupation of the person who will keep the records of a society after its dissolution,
+
+(iii) the full name, address and email address of the person requesting continuance of a society, and
+
+(iv) the full name, address and email address of the person requesting revival of a society, the relationship of the person to the society and the reason that revival is requested.
 
 ### Forms
 
-18 (1) The forms to be used for designated documents are to be in the electronic formats established by the Registrar.
+18 (1) The forms to be used for corporate designated documents and non-profit designated documents are to be in the electronic formats established by the Registrar.
 
-(2) The form and content of all certificates that the Registrar is authorized or required to issue under the Business Corporations Act or the Partnership Act , or under a court order under either Act, are as determined by the Registrar.
+(2) The form and content of all certificates that the Registrar is authorized or required to issue under the Business Corporations Act , the Companies Act , the Partnership Act , the Religious Societies’ Land Act , the Societies Act or any other enactment that provides for the incorporation of for-profit organizations or non-profit organizations, or under a court order under any of those Acts, are to be determined by the Registrar.
 
-### Filing, etc., of non-designated documents
+### Filing, etc., of documents
 
-19 Where any court order or other document that is not a designated document is authorized or required by an enactment or a court to be filed, registered, sent or delivered to the Registrar in respect of a matter dealt with under the Business Corporations Act or the Partnership Act , that court order or other document must be filed, registered, sent or delivered to the Registrar in a paper form unless the Registrar directs otherwise.
+19 Where a court order or other document that is not a corporate designated document or non-profit designated document is authorized or required by an enactment or a court to be filed, registered, sent or delivered to the Registrar in respect of a matter dealt with under the Business Corporations Act , the Companies Act , the Partnership Act , the Religious Societies’ Land Act , the Societies Act or any other enactment that provides for the incorporation of for-profit organizations or non-profit organizations, that court order or other document must be filed, registered, sent or delivered to the Registrar in a paper form unless the Registrar directs otherwise.
 
 ### Authorized representative signatures and name insertions
 
-20 The signature of the authorized representative is not required in respect of a transmittal, but the name of the authorized representative must be inserted in the appropriate field in the designated document, which insertion has the same force as if the authorized representative had signed the document.
+20 The signature of the authorized representative is not required in respect of a transmittal, but the name of the authorized representative must be inserted in the appropriate field in the corporate designated document or non-profit designated document, as applicable, which insertion has the same force as if the authorized representative had signed the document.
 
 ### Effect of transmittal
 
-21 A transmittal constitutes a request to the Registrar that the Registrar, in accordance with the Business Corporations Act or the Partnership Act , as the case may be, as modified by Schedule 12 and this Regulation, file, register, maintain or otherwise deal with the designated document transmitted.
+21 A transmittal constitutes a request to the Registrar that the Registrar, in accordance with the Business Corporations Act , the Companies Act , the Partnership Act , the Religious Societies’ Land Act , the Societies Act or any other enactment that provides for the incorporation of for-profit organizations or non-profit organizations, as the case may be, as modified by Schedule 12 and this Regulation, file, register, maintain or otherwise deal with the corporate designated document or non-profit designated document transmitted.
 
 ### Duties of accredited persons on document authorization
 
-22 An accredited person who carries out functions respecting designated document authorization shall ensure
+22 An accredited person who carries out functions respecting corporate designated document authorization or non-profit designated document authorization, as applicable, shall ensure
 
-(a) that the designated document is completed in a manner that complies with the Business Corporations Act or the Partnership Act , as the case may be, as modified by Schedule 12 and this Regulation;
+(a) that the corporate designated document is completed in a manner that complies with the Business Corporations Act , the Partnership Act or any other enactment that provides for the incorporation of for-profit organizations, as the case may be, as modified by Schedule 12 and this Regulation;
 
-(b) that the designated document complies with the policies and procedures of the Registrar;
+(a.1) that the non-profit designated document is completed in a manner that complies with the Companies Act , the Religious Societies’ Land Act , the Societies Act or any other enactment that provides for the incorporation of non-profit organizations, as the case may be, as modified by Schedule 12 and this Regulation;
 
-(c) that, where a NUANS report is required, the report has been reviewed and its number inserted in the appropriate field of the designated document;
+(b) that the corporate designated document and the non-profit designated document comply with the policies and procedures of the Registrar;
 
-(d) that the designated document is in the electronic format established by the Registrar and indicates in the appropriate fields the name of the authorized representative and the accredited person’s ID code;
+(c) that, where a NUANS report is required, the report has been reviewed and its number inserted in the appropriate field of the corporate designated document or the non-profit designated document, as applicable;
+
+(c.1) that, where a NUANS report is required for a non-profit designated document, the report has been recorded as the appropriate designated document and submitted to the Registrar;
+
+(d) that the corporate designated document or the non-profit designated document, as the case may be, is in the electronic format established by the Registrar and indicates in the appropriate fields the name of the authorized representative and the accredited person’s ID code;
 
 (e) that, unless the accredited person personally knows the authorized representative, the identity of the authorized representative is confirmed by the authorized representative’s motor vehicle operator’s licence number or some other form of identification that is acceptable to the Registrar.
 
@@ -273,7 +329,7 @@ and
 
 23 Anything provided under section 22(e) for the purpose of confirming identification of an authorized representative
 
-(a) does not form part of the designated document nor of the official records of the Corporate Registry,
+(a) does not form part of a corporate designated document, non-profit designated document or official record of the Corporate Registry,
 
 (b) is not eligible to be the subject of a search, and
 
@@ -281,9 +337,9 @@ and
 
 ### Effect of transmittal and authorization
 
-24 (1) On receipt of a transmittal, the Registrar shall, if the designated document is authorized,
+24 (1) On receipt of a transmittal, the Registrar shall, if the corporate designated document or non-profit designated document is authorized,
 
-(a) issue by electronic or other means the appropriate certificate or other document authorized by the Business Corporations Act or the Partnership Act , as the case may be, and
+(a) issue by electronic or other means the appropriate certificate or other document authorized by the Business Corporations Act , the Companies Act , the Partnership Act , the Religious Societies’ Land Act , the Societies Act or any other enactment that provides for the incorporation of for-profit organizations or non-profit organizations, as the case may be, and
 
 (b) maintain in the electronic database of the Corporate Registry the certificate or other document referred to in clause (a) and the information contained in the transmittal and in that certificate or other document .
 
@@ -295,7 +351,9 @@ and
 
 ### Requirements for corporation re NUANS report
 
-25 Where a NUANS report is required in conjunction with any designated document, the corporation on whose behalf that report was obtained shall, after the report has been reviewed by an accredited person, maintain the original of the report and provide it to the Registrar on request by the Registrar.
+25 (1) Where a NUANS report is required in conjunction with any corporate designated document, the corporation on whose behalf that report was obtained shall, after the report has been reviewed by an accredited person, maintain the original of the report and provide it to the Registrar on request by the Registrar.
+
+(2) Where a NUANS report is required in conjunction with any non-profit designated document, after the report has been reviewed by an accredited person, the original report must be submitted to the Registrar.
 
 ### Entitlement to perform searches
 
@@ -323,13 +381,15 @@ of a fee referred to in subsection (1) if the Registrar is satisfied that the de
 
 (3) A person may not charge a service charge in respect of registry services provided by accredited persons under Division 2 of Part 2 of
 
-(a) the Business Corporations Regulation , or
+(a) the Business Corporations Regulation ,
 
-(b) the Partnership Regulation .
+(b) the Partnership Regulation , or
+
+(c) any other enactment that provides for the incorporation of for-profit organizations.
 
 ### Powers of Registrar under other enactments
 
-29 Nothing in this Regulation is to be construed so as to restrict any of the powers of the Registrar under the Business Corporations Act , the Partnership Act or Schedule 12.
+29 Nothing in this Regulation is to be construed so as to restrict any of the powers of the Registrar under Schedule 12 or under the Business Corporations Act , the Companies Act , the Partnership Act , the Religious Societies’ Land Act , the Societies Act or any other enactment that provides for the incorporation of for-profit organizations or non-profit organizations.
 
 30 Repealed AR 168/2016 s2.
 
