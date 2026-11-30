@@ -7,7 +7,7 @@ tags: ["bc", "regulation", "en"]
 jurisdiction: "bc"
 language: "en"
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:20:56Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:20:52Z }
 sources:
   - id: "official"
     resource: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/employstanrecip/xml"
@@ -17,7 +17,7 @@ sources:
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/REGULATIONS-BC/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:20:56Z"
+    last_modified: "2026-11-28T11:20:52Z"
 ---
 
 # Reciprocating Provinces and Designated Statutory Authorities
