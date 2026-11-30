@@ -11,7 +11,7 @@ document_date: "1987-01-01"
 translation: "../fr/CCSM-c-F35.md"
 upstream_license: "Users are responsible for identifying and complying with all legal restrictions on the reproduction or publication of these documents, including any valid license terms, publication bans, statutory anonymity requirements, and privacy obligations. License from upstream source: https://manitoba.ca/legal/mb_laws.html; Archived (as of 6 November 2026): https://perma.cc/6XPS-5YTQ; Note: © King's Printer for Manitoba. Source: Manitoba Laws website (https://web2.gov.mb.ca/laws/). This reproduction of Manitoba legislation is not an official version and has not been made in affiliation with or with the endorsement of the Government of Manitoba. The official versions should be consulted for all purposes of interpreting and applying the law."
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:06:34Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:06:33Z }
 sources:
   - id: "official"
     resource: "https://web2.gov.mb.ca/laws/statutes/ccsm/f035.php?lang=en"
@@ -21,7 +21,7 @@ sources:
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/LEGISLATION-MB/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:06:34Z"
+    last_modified: "2026-11-28T11:06:33Z"
 ---
 
 # The Farm Lands Ownership Act
@@ -66,14 +66,6 @@ HER MAJESTY, by and with the advice and consent of the Legislative Assembly of M
 
 (c) of which a majority of the issued and outstanding shares of each class of share are legally and beneficially owned by farmers or eligible individuals related to farmers; (« corporation agricole familiale »)
 
-"farm land" means real property that is situated outside a city, town, village (including an unincorporated village) or hamlet and that is used or is reasonably capable of being used for farming, but excludes
-
-(a) minerals, excepting sand and gravel, contained in real property,
-
-(b) real property used for the purpose of extracting, processing, storing, or transporting of minerals, excepting sand and gravel, and
-
-(c) real property used by a corporation supplying telecommunication, railway, pipeline or other services prescribed by the board or by regulation where and for so long as the real property is used for the purpose of supplying those services or purposes ancillary thereto; (« terres agricoles »)
-
 "farmer" means an eligible individual
 
 (a) who receives a significant portion of their income either directly or indirectly from their occupation of farming, and
@@ -81,6 +73,14 @@ HER MAJESTY, by and with the advice and consent of the Legislative Assembly of M
 (b) who spends a significant portion of their time actively engaged in farming; (« agriculteur »)
 
 "farming" includes tillage of the soil, livestock production, raising poultry, dairying, fur farming, tree farming, horticulture, bee keeping, fish farming or any other activity undertaken to produce agricultural products; but does not include the purchase and resale of agricultural products, or the commercial processing of agricultural products; (« agriculture »)
+
+"farm land" means real property that is situated outside a city, town, village (including an unincorporated village) or hamlet and that is used or is reasonably capable of being used for farming, but excludes
+
+(a) minerals, excepting sand and gravel, contained in real property,
+
+(b) real property used for the purpose of extracting, processing, storing, or transporting of minerals, excepting sand and gravel, and
+
+(c) real property used by a corporation supplying telecommunication, railway, pipeline or other services prescribed by the board or by regulation where and for so long as the real property is used for the purpose of supplying those services or purposes ancillary thereto; (« terres agricoles »)
 
 "foreign purchase fee" means a fee which may be levied against the purchase of farm land by persons granted an exemption under subsection 3(3); (« droit imposé aux acheteurs étrangers »)
 

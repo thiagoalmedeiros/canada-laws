@@ -11,7 +11,7 @@ document_date: "1990-01-12"
 translation: "../en/CCSM-c-M226.md"
 upstream_license: "Users are responsible for identifying and complying with all legal restrictions on the reproduction or publication of these documents, including any valid license terms, publication bans, statutory anonymity requirements, and privacy obligations. License from upstream source: https://manitoba.ca/legal/mb_laws.html; Archived (as of 6 November 2026): https://perma.cc/6XPS-5YTQ; Note: © King's Printer for Manitoba. Source: Manitoba Laws website (https://web2.gov.mb.ca/laws/). This reproduction of Manitoba legislation is not an official version and has not been made in affiliation with or with the endorsement of the Government of Manitoba. The official versions should be consulted for all purposes of interpreting and applying the law."
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:10:55Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:10:54Z }
 sources:
   - id: "official"
     resource: "https://web2.gov.mb.ca/laws/statutes/ccsm/m226.php?lang=en"
@@ -21,7 +21,7 @@ sources:
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/LEGISLATION-MB/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:10:55Z"
+    last_modified: "2026-11-28T11:10:54Z"
 ---
 
 # Loi sur l'évaluation municipale
@@ -402,7 +402,7 @@ n) engager des experts-conseils ou du personnel professionnel ou technique charg
 
 6(1) Le lieutenant-gouverneur en conseil peut, par règlement :
 
-a) prescrire des barêmes de taux d'évaluation applicables aux voies de chemin de fer, aux pipelines et aux réseaux de distribution de gaz;
+a) prescrire des barèmes de taux d'évaluation applicables aux voies de chemin de fer, aux pipelines et aux réseaux de distribution de gaz;
 
 b) prescrire des catégories de biens imposables selon l'utilisation qui en est faite, la taille, le type de propriété et le genre;
 
@@ -1352,7 +1352,7 @@ d) le refus de l'évaluateur de modifier le rôle d'évaluation en application d
 
 ### Chemins de fer, pipelines et réseaux de distribution
 
-42(2) Le comité ne peut réviser les barêmes de taux d'évaluation prévus à l'alinéa 6(1)a).
+42(2) Le comité ne peut réviser les barèmes de taux d'évaluation prévus à l'alinéa 6(1)a).
 
 ### Conditions
 

@@ -11,7 +11,7 @@ document_date: "1993-12-17"
 translation: "../en/Man-Reg-226-93.md"
 upstream_license: "Users are responsible for identifying and complying with all legal restrictions on the reproduction or publication of these documents, including any valid license terms, publication bans, statutory anonymity requirements, and privacy obligations. License from upstream source: https://manitoba.ca/legal/mb_laws.html; Archived (as of 6 November 2026): https://perma.cc/6XPS-5YTQ; Note: © King's Printer for Manitoba. Source: Manitoba Laws website (https://web2.gov.mb.ca/laws/). This reproduction of Manitoba regulations is not an official version and has not been made in affiliation with or with the endorsement of the Government of Manitoba. The official versions should be consulted for all purposes of interpreting and applying the law."
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:53:04Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:53:01Z }
 sources:
   - id: "official"
     resource: "https://web2.gov.mb.ca/laws/regs/current/226-93.php?lang=en"
@@ -21,7 +21,7 @@ sources:
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/REGULATIONS-MB/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:53:04Z"
+    last_modified: "2026-11-28T11:53:01Z"
 ---
 
 # Règlement sur le régime de pension des députés de l'Assemblée législative
@@ -114,7 +114,7 @@ d) elle a cessé d'être députée.
 
 4(1) Le ministre doit payer aux personnes admissibles à recevoir une pension en vertu de l'article 3 une pension calculée selon la formule suivante :
 
-### P = (A/12) × 0,02 × M
+P = (A/12) × 0,02 × M
 
 Dans cette formule :
 
@@ -138,7 +138,7 @@ b) l'indice canadien des prix à la consommation s'est élevé entre le 31 déce
 
 L'augmentation est établie selon la formule suivante :
 
-### N = (P × C)/D
+N = (P × C)/D
 
 Dans cette formule :
 
@@ -278,7 +278,7 @@ a) conformément à une ordonnance de la Cour du Banc du Roi rendue en vertu de 
 
 b) conformément à une entente écrite entre un député et son conjoint ou conjoint de fait, leurs éléments d'actif familiaux sont partagés entre eux;
 
-c) [abrogé] R.M. 99/2004;
+c) [abrogé] R.M. 99/2004 ;
 
 le crédit de prestations de pension du député prévu au régime est partagé entre lui et son conjoint ou conjoint de fait. Le partage se fait de la façon prévue au régime et imposée par l'administrateur, même si l'ordonnance ou l'entente, selon le cas, exige qu'il soit fait d'une autre façon.
 

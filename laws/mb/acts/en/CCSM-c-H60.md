@@ -11,7 +11,7 @@ document_date: "1985-06-26"
 translation: "../fr/CCSM-c-H60.md"
 upstream_license: "Users are responsible for identifying and complying with all legal restrictions on the reproduction or publication of these documents, including any valid license terms, publication bans, statutory anonymity requirements, and privacy obligations. License from upstream source: https://manitoba.ca/legal/mb_laws.html; Archived (as of 6 November 2026): https://perma.cc/6XPS-5YTQ; Note: © King's Printer for Manitoba. Source: Manitoba Laws website (https://web2.gov.mb.ca/laws/). This reproduction of Manitoba legislation is not an official version and has not been made in affiliation with or with the endorsement of the Government of Manitoba. The official versions should be consulted for all purposes of interpreting and applying the law."
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:08:12Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:08:10Z }
 sources:
   - id: "official"
     resource: "https://web2.gov.mb.ca/laws/statutes/ccsm/h060.php?lang=en"
@@ -21,7 +21,7 @@ sources:
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/LEGISLATION-MB/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:08:12Z"
+    last_modified: "2026-11-28T11:08:10Z"
 ---
 
 # The Highway Traffic Act
@@ -10507,7 +10507,7 @@ and must review the driving record and determine whether the person continues to
 
 318.9 A motor carrier must ensure that a driver who drives or tows a regulated vehicle on the motor carrier's behalf complies with sections 318.2 to 318.4.
 
-### Definitions
+### Definition
 
 318.10(1) In this section, "record" means a record regardless of physical form.
 

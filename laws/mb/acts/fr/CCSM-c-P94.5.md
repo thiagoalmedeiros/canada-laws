@@ -11,7 +11,7 @@ document_date: "2009-10-08"
 translation: "../en/CCSM-c-P94.5.md"
 upstream_license: "Users are responsible for identifying and complying with all legal restrictions on the reproduction or publication of these documents, including any valid license terms, publication bans, statutory anonymity requirements, and privacy obligations. License from upstream source: https://manitoba.ca/legal/mb_laws.html; Archived (as of 6 November 2026): https://perma.cc/6XPS-5YTQ; Note: © King's Printer for Manitoba. Source: Manitoba Laws website (https://web2.gov.mb.ca/laws/). This reproduction of Manitoba legislation is not an official version and has not been made in affiliation with or with the endorsement of the Government of Manitoba. The official versions should be consulted for all purposes of interpreting and applying the law."
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:14:17Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:14:15Z }
 sources:
   - id: "official"
     resource: "https://web2.gov.mb.ca/laws/statutes/ccsm/p094-5.php?lang=en"
@@ -21,7 +21,7 @@ sources:
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/LEGISLATION-MB/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:14:17Z"
+    last_modified: "2026-11-28T11:14:15Z"
 ---
 
 # Loi sur les services de police
@@ -1444,9 +1444,7 @@ f) la réception de la part du public de signalements d'incidents criminels ou d
 
 ### Application des textes législatifs des Premières nations
 
-77.18 S'ils y sont autorisés par une Première nation,
-
-les agents de sécurité des Premières nations peuvent faire appliquer les textes qui suivent, le cas échéant :
+77.18 S'ils y sont autorisés par une Première nation, les agents de sécurité des Premières nations peuvent faire appliquer les textes qui suivent, le cas échéant :
 
 a) les règlements administratifs de la Première nation;
 

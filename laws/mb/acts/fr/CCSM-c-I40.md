@@ -11,7 +11,7 @@ document_date: "1987-01-01"
 translation: "../en/CCSM-c-I40.md"
 upstream_license: "Users are responsible for identifying and complying with all legal restrictions on the reproduction or publication of these documents, including any valid license terms, publication bans, statutory anonymity requirements, and privacy obligations. License from upstream source: https://manitoba.ca/legal/mb_laws.html; Archived (as of 6 November 2026): https://perma.cc/6XPS-5YTQ; Note: © King's Printer for Manitoba. Source: Manitoba Laws website (https://web2.gov.mb.ca/laws/). This reproduction of Manitoba legislation is not an official version and has not been made in affiliation with or with the endorsement of the Government of Manitoba. The official versions should be consulted for all purposes of interpreting and applying the law."
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:08:34Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:08:32Z }
 sources:
   - id: "official"
     resource: "https://web2.gov.mb.ca/laws/statutes/ccsm/i040.php?lang=en"
@@ -21,7 +21,7 @@ sources:
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/LEGISLATION-MB/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:08:34Z"
+    last_modified: "2026-11-28T11:08:32Z"
 ---
 
 # Loi sur les assurances
@@ -5498,7 +5498,7 @@ b) l'assuré non nommément désigné dans le contrat d'assurance contre la resp
 
 ### Limite de l'assurance-automobile collective
 
-257(1) Les bureaux de tarification et les assureurs autorisés à faire le commerce d'assurance au Manitoba ne peuvent fixer ou établir un taux ou un barême de taux de primes ou imposer un taux d'assurance-automobile à un groupe de personnes parce que ce groupe exerce un métier, une activité, une profession ou un emploi ou parce que les personnes sont membres d'une guilde, d'un syndicat, d'une société, d'un club, d'une association, en raison de leur emploi commun ou de leur poste commun dans le même édifice ou groupe d'édifices ou pour toute autre raison qui ferait que le prix payé par chacune des personnes du groupe serait inférieur à celui qu'elle devrait payer pour une assurance individuelle. Les assureurs ou les autres personnes qui contreviennent au présent article commettent une infraction.
+257(1) Les bureaux de tarification et les assureurs autorisés à faire le commerce d'assurance au Manitoba ne peuvent fixer ou établir un taux ou un barème de taux de primes ou imposer un taux d'assurance-automobile à un groupe de personnes parce que ce groupe exerce un métier, une activité, une profession ou un emploi ou parce que les personnes sont membres d'une guilde, d'un syndicat, d'une société, d'un club, d'une association, en raison de leur emploi commun ou de leur poste commun dans le même édifice ou groupe d'édifices ou pour toute autre raison qui ferait que le prix payé par chacune des personnes du groupe serait inférieur à celui qu'elle devrait payer pour une assurance individuelle. Les assureurs ou les autres personnes qui contreviennent au présent article commettent une infraction.
 
 ### Taux spéciaux
 

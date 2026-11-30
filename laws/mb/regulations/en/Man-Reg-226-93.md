@@ -11,7 +11,7 @@ document_date: "1993-12-17"
 translation: "../fr/Man-Reg-226-93.md"
 upstream_license: "Users are responsible for identifying and complying with all legal restrictions on the reproduction or publication of these documents, including any valid license terms, publication bans, statutory anonymity requirements, and privacy obligations. License from upstream source: https://manitoba.ca/legal/mb_laws.html; Archived (as of 6 November 2026): https://perma.cc/6XPS-5YTQ; Note: © King's Printer for Manitoba. Source: Manitoba Laws website (https://web2.gov.mb.ca/laws/). This reproduction of Manitoba regulations is not an official version and has not been made in affiliation with or with the endorsement of the Government of Manitoba. The official versions should be consulted for all purposes of interpreting and applying the law."
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:53:04Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:53:01Z }
 sources:
   - id: "official"
     resource: "https://web2.gov.mb.ca/laws/regs/current/226-93.php?lang=en"
@@ -21,7 +21,7 @@ sources:
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/REGULATIONS-MB/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:53:04Z"
+    last_modified: "2026-11-28T11:53:01Z"
 ---
 
 # Members of the Legislative Assembly Pension Plan Regulation
@@ -116,7 +116,7 @@ is eligible to receive a pension under the Plan.
 
 4(1) The minister shall pay to each person eligible to receive a pension under section 3 a pension calculated in accordance with the following formula:
 
-### P = Y/12 ×.02 × A
+P = Y/12 ×.02 × A
 
 In this formula,
 
@@ -140,7 +140,7 @@ A is the average of the annual indemnities and additional remuneration the perso
 
 the monthly pension payable to the person shall be increased, as of April 1 of the pension year, in accordance with the following formula:
 
-### N = (P × C)/D
+N = (P × C)/D
 
 In this formula,
 

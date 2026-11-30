@@ -11,7 +11,7 @@ document_date: "1997-06-28"
 translation: "../fr/CCSM-c-L12.md"
 upstream_license: "Users are responsible for identifying and complying with all legal restrictions on the reproduction or publication of these documents, including any valid license terms, publication bans, statutory anonymity requirements, and privacy obligations. License from upstream source: https://manitoba.ca/legal/mb_laws.html; Archived (as of 6 November 2026): https://perma.cc/6XPS-5YTQ; Note: © King's Printer for Manitoba. Source: Manitoba Laws website (https://web2.gov.mb.ca/laws/). This reproduction of Manitoba legislation is not an official version and has not been made in affiliation with or with the endorsement of the Government of Manitoba. The official versions should be consulted for all purposes of interpreting and applying the law."
 status: "stable"
-generated: { by: process:canada-laws-provincial-converter, at: 2026-11-21T11:09:28Z }
+generated: { by: process:canada-laws-provincial-converter, at: 2026-11-28T11:09:27Z }
 sources:
   - id: "official"
     resource: "https://web2.gov.mb.ca/laws/statutes/ccsm/l012.php?lang=en"
@@ -21,7 +21,7 @@ sources:
     resource: "https://huggingface.co/datasets/a2aj/canadian-laws/blob/main/LEGISLATION-MB/train.parquet"
     title: "A2AJ Canadian Laws dataset"
     author: "org:a2aj"
-    last_modified: "2026-11-21T11:09:28Z"
+    last_modified: "2026-11-28T11:09:27Z"
 ---
 
 # The Labour-Sponsored Venture Capital Corporations Act
@@ -620,7 +620,7 @@ and shall give the corporation that made the investment written notice of the de
 
 10.1(1) The minister must designate a person employed under the minister, or appoint a person who is not an employee of the government, as an administrator to be responsible for monitoring and enforcing compliance with the following provisions of this Act:
 
-(a) Part 3 (investments), except section 6 (investment policies);
+(a) Part 3 (Investments), except section 6 (investment policies);
 
 (b) section 11 (prohibition against reduction of stated capital, dissolution);
 
@@ -656,7 +656,7 @@ and shall give the corporation that made the investment written notice of the de
 
 10.2(1) The commission is responsible for monitoring a labour-sponsored venture capital corporation's compliance with its disclosure obligations under
 
-(a) Part 2.1 (governance);
+(a) Part 2.1 (Governance);
 
 (b) subsection 6(2) (investment policies);
 
