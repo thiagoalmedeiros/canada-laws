@@ -388,6 +388,7 @@
 * [Nova Scotia Power Reorganization (1998) Act](SNS-1998-c-19.md) - Nova Scotia Act, SNS 1998, c 19.
 * [Nova Scotia Tartan Act](RSNS-1989-c-318.md) - Nova Scotia Act, RSNS 1989, c 318.
 * [Nova Scotia Teachers College Foundation Act](SNS-1998-c-20.md) - Nova Scotia Act, SNS 1998, c 20.
+* [Nova Scotia Wine Authority Act](SNS-2022-c-6.md) - Nova Scotia Act, SNS 2022, c 6.
 * [Oak Island Treasure Act](SNS-2010-c-39.md) - Nova Scotia Act, SNS 2010, c 39.
 * [Occupational Health and Safety Act](SNS-1996-c-7.md) - Nova Scotia Act, SNS 1996, c 7.
 * [Occupiers' Liability Act](SNS-1996-c-27.md) - Nova Scotia Act, SNS 1996, c 27.

@@ -1,5 +1,8 @@
 # Nova Scotia: update log
 
+## 2026-11-30
+* **Update**: Refreshed from the A2AJ Canadian Laws dataset (2020 laws added, changed or removed).
+
 ## 2026-11-23
 * **Update**: Refreshed from the A2AJ Canadian Laws dataset (2024 laws added, changed or removed).
 
