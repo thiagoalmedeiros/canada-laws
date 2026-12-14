@@ -298,6 +298,7 @@
 * [College of Immigration and Citizenship Consultants Act](C-33.6.md) - An Act respecting the College of Immigration and Citizenship Consultants
 * [College of Patent Agents and Trademark Agents Act](C-33.7.md) - An Act to establish the College of Patent Agents and Trademark Agents
 * [Commercial Arbitration Act](C-34.6.md) - An Act relating to commercial arbitration
+* [Commissioner for Modern Treaty Implementation Act](C-34.7.md) - An Act respecting the Commissioner for Modern Treaty Implementation
 * [Communications Security Establishment Act](C-35.3.md) - An Act to establish the Communications Security Establishment
 * [Companies’ Creditors Arrangement Act](C-36.md) - An Act to facilitate compromises and arrangements between companies and their creditors
 * [Competition Act](C-34.md) - An Act to provide for the general regulation of trade and commerce in respect of conspiracies, trade practices and mergers affecting competition
@@ -594,6 +595,7 @@
 * [Lieutenant Governors Superannuation Act](L-8.md) - An Act to provide for the payment of superannuation benefits to Lieutenant Governors
 * [Lincoln Alexander Day Act](L-8.5.md) - An Act respecting Lincoln Alexander Day
 * [Livestock Feed Assistance Act](L-10.md) - An Act to provide assistance to livestock feeders in Eastern Canada, British Columbia, Yukon, the Northwest Territories and Nunavut
+* [Living Donor Recognition Medal Act](L-11.5.md) - An Act respecting the establishment and award of a Living Donor Recognition Medal
 * [The Loan Act, 1936](T-10.43.md) - An Act to authorize the raising, by way of loan, of certain sums of money for the Public Service
 * [Lobbying Act](L-12.4.md) - An Act respecting lobbying
 * [Maanulth First Nations Final Agreement Act](M-0.55.md) - An Act to give effect to the Maanulth First Nations Final Agreement and to make consequential amendments to other Acts

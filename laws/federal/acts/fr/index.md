@@ -364,6 +364,7 @@
 * [Loi sur la manutention des grains en Colombie-Britannique](B-8.2.md) - Loi portant reprise et continuation des opérations de manutention des grains dans les ports de Vancouver et de Prince Rupert, en Colombie-Britannique
 * [Loi sur la marine marchande du Canada](S-9.md) - Loi concernant la marine marchande
 * [Loi sur la médaille canadienne du maintien de la paix](C-21.1.md) - Loi sur la création d’une médaille canadienne du maintien de la paix et son attribution aux Canadiens ayant servi dans une mission internationale de maintien de la paix
+* [Loi sur la médaille de reconnaissance pour les donneurs vivants](L-11.5.md) - Loi prévoyant la création et l’attribution d’une médaille de reconnaissance pour les donneurs vivants
 * [Loi sur la médiation en matière d’endettement agricole](F-2.27.md) - Loi visant à faciliter la médiation entre les agriculteurs insolvables et leurs créanciers, modifiant la Loi sur les sanctions administratives pécuniaires en matière d’agriculture et d’agroalimentaire et abrogeant la Loi sur l’examen de…
 * [Loi sur la mise au point des pensions du service public](P-33.6.md) - Loi concernant la mise au point de certaines pensions du service public
 * [Loi sur la mise en oeuvre de mesures concernant le règlement de revendications (Alberta et Saskatchewan)](C-31.7.md) - Loi facilitant la mise en oeuvre des dispositions des règlements de revendications des premières nations en Alberta et en Saskatchewan qui ont trait à la création de réserves ou à l’adjonction de terres à des réserves existantes, et appo…
@@ -576,6 +577,7 @@
 * [Loi sur le Collège des consultants en immigration et en citoyenneté](C-33.6.md) - Loi concernant le Collège des consultants en immigration et en citoyenneté
 * [Loi sur le Comité des parlementaires sur la sécurité nationale et le renseignement](N-16.6.md) - Loi constituant le Comité des parlementaires sur la sécurité nationale et le renseignement et modifiant certaines lois en conséquence
 * [Loi sur le commerce des spiritueux](S-15.6.md) - Loi concernant la mise en oeuvre d’engagements commerciaux internationaux pris par le Canada concernant des spiritueux provenant de pays étrangers
+* [Loi sur le commissaire à la mise en œuvre des traités modernes](C-34.7.md) - Loi concernant le commissaire à la mise en oeuvre des traités modernes
 * [Loi sur le commissaire au renseignement](I-14.85.md) - Loi concernant le bureau du commissaire au renseignement
 * [Loi sur le compte de service et de réduction de la dette](D-0.5.md) - Loi concernant la comptabilisation de certains paiements en vue du service et de la réduction de la dette du Canada
 * [Loi sur le Conseil canadien des normes](S-16.md) - Loi portant création du Conseil canadien des normes

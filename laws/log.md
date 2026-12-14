@@ -1,5 +1,8 @@
 # Canadian laws: update log
 
+## 2026-12-14
+* **Update**: [Canada (federal)](federal/): 127 laws added, changed or removed.
+
 ## 2026-11-30
 * **Update**: [ns](ns/): 2020 laws added, changed or removed.
 * **Update**: [nl](nl/): 2069 laws added, changed or removed.

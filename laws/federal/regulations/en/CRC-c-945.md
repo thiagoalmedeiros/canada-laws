@@ -8,28 +8,28 @@ jurisdiction: "federal"
 language: "en"
 number: "C.R.C., c. 945"
 source_id: "C.R.C.,_c._945"
-current_to: "2026-10-29"
-last_amended: "2026-06-18"
+current_to: "2026-11-12"
+last_amended: "2026-11-04"
 in_force: true
 translation: "../fr/CRC-ch-945.md"
 status: "stable"
-generated: { by: process:canada-laws-federal-converter, at: 2026-10-29T00:00:00Z }
+generated: { by: process:canada-laws-federal-converter, at: 2026-11-12T00:00:00Z }
 sources:
   - id: "justice-xml"
     resource: "https://github.com/justicecanada/laws-lois-xml/blob/main/eng/regulations/C.R.C.,_c._945.xml"
     title: "Justice Canada consolidated XML (laws-lois-xml)"
     author: "org:justice-canada"
-    last_modified: "2026-10-29T00:00:00Z"
+    last_modified: "2026-11-12T00:00:00Z"
   - id: "justice-laws"
     resource: "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/"
     title: "Justice Laws Website"
     author: "org:justice-canada"
-    last_modified: "2026-06-18T00:00:00Z"
+    last_modified: "2026-11-04T00:00:00Z"
 ---
 
 # Income Tax Regulations
 
-C.R.C., c. 945 · Consolidated: 2026-10-29 · Last amended: 2026-06-18
+C.R.C., c. 945 · Consolidated: 2026-11-12 · Last amended: 2026-11-04
 
 Enabling authority: [INCOME TAX ACT](../../acts/en/I-3.3.md)
 
@@ -19504,11 +19504,13 @@ but does not include payments under an indexed debt obligation where, at any tim
 
 - **(i)** Royal Canadian Mint;
 
-- **(j)** VIA Rail Canada Inc; and
+- **(j)** VIA Rail Canada Inc.;
 
-- **(k)** Project Deliver II Ltd.
+- **(k)** Project Deliver II Ltd.; and
 
-<sub>History: \[NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.\]; SOR/84-744, s. 1; SOR/85-175, s. 1; SOR/86-1092, s. 18; 1991, c. 10, s. 19; SOR/91-174, s. 1; SOR/91-557, s. 1; SOR/91-603, s. 1; SOR/94-405, s. 1; SOR/94-686, s. 39(F); SOR/97-28, s. 1; 2001, c. 22, s. 22; SOR/2003-397, s. 1; SOR/2018-160, s. 1</sub>
+- **(l)** Build Canada Homes Holdings Inc.
+
+<sub>History: \[NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.\]; SOR/84-744, s. 1; SOR/85-175, s. 1; SOR/86-1092, s. 18; 1991, c. 10, s. 19; SOR/91-174, s. 1; SOR/91-557, s. 1; SOR/91-603, s. 1; SOR/94-405, s. 1; SOR/94-686, s. 39(F); SOR/97-28, s. 1; 2001, c. 22, s. 22; SOR/2003-397, s. 1; SOR/2018-160, s. 1; SOR/2026-228, s. 1</sub>
 
 ## PART LXXII — \[Repealed, SOR/2001-295, s. 5\]
 
@@ -32824,14 +32826,9 @@ where
 
 > - **(d.1)** a payment made during the lifetime of an annuitant referred to in the definition *annuitant* in subsection 146.3(1) of the Act under a registered retirement income fund of that annuitant, other than a payment to the extent that it is in respect of the minimum amount (determined in accordance with subsection 146.3(1), (1.6) or (1.7) of the Act, as the case may be) under the fund for a year,
 
-###### — SOR/2026-228, s. 1(1)
-
-**1** **(1)** Section 7100 of the [Income Tax Regulations](CRC-c-945.md)[^fn_EN_Income_Tax_Regulations_2026-July-22_hq_1784729555] is amended by striking out “and” the end of paragraph (j), by adding “and” at the end of paragraph (k) and by adding the following after paragraph (k):
-
-> - **(l)** Build Canada Homes Holdings Inc.
-
 ## Recent amendments
 
+- SOR/2026-228 2026-11-04
 - 2026, c. 22 2026-06-18
 - 2026, c. 3 2026-03-26
 - SOR/2025-193 2025-09-19
@@ -32841,8 +32838,3 @@ where
 - 2022, c. 10 2025-01-01
 - SOR/2024-231 2024-11-22
 - 2024, c. 15 2024-07-01
-- 2024, c. 15 2024-06-20
-
----
-
-[^fn_EN_Income_Tax_Regulations_2026-July-22_hq_1784729555]: C.R.C., c. 945

@@ -8,18 +8,18 @@ jurisdiction: "federal"
 language: "fr"
 number: "C.R.C., ch. 604"
 source_id: "C.R.C.,_ch._604"
-current_to: "2026-09-03"
+current_to: "2026-11-29"
 last_amended: "2026-09-01"
 in_force: true
 translation: "../en/CRC-c-604.md"
 status: "stable"
-generated: { by: process:canada-laws-federal-converter, at: 2026-09-03T00:00:00Z }
+generated: { by: process:canada-laws-federal-converter, at: 2026-11-29T00:00:00Z }
 sources:
   - id: "justice-xml"
     resource: "https://github.com/justicecanada/laws-lois-xml/blob/main/fra/reglements/C.R.C.,_ch._604.xml"
     title: "Justice Canada consolidated XML (laws-lois-xml)"
     author: "org:justice-canada"
-    last_modified: "2026-09-03T00:00:00Z"
+    last_modified: "2026-11-29T00:00:00Z"
   - id: "justice-laws"
     resource: "https://laws-lois.justice.gc.ca/fra/reglements/C.R.C.,_ch._604/"
     title: "Justice Laws Website"
@@ -29,7 +29,7 @@ sources:
 
 # Liste des marchandises d’importation contrôlée
 
-C.R.C., ch. 604 · Codification: 2026-09-03 · Dernière modification: 2026-09-01
+C.R.C., ch. 604 · Codification: 2026-11-29 · Dernière modification: 2026-09-01
 
 Autorité habilitante: [LOI SUR LES LICENCES D’EXPORTATION ET D’IMPORTATION](../../acts/fr/E-19.md)
 
@@ -761,6 +761,30 @@ Autorité habilitante: [LOI SUR LES LICENCES D’EXPORTATION ET D’IMPORTATION]
 
 \[Abrogées, DORS/89-363, art. 3\]
 
+## MODIFICATIONS NON EN VIGUEUR
+
+###### — DORS/2026-240, art. 1
+
+**1** **(1)** La [Liste des marchandises d’importation contrôlée](CRC-ch-604.md)[^nbp_81000-2-6374_hq_1793904919] est modifiée par adjonction, après l’article 195, de ce qui suit :
+
+> **196** **(1)** Maïs, pois, haricots verts, haricots jaunes, mélanges de pois et de carottes, mélanges de légumes, haricots blancs, haricots noirs, haricots rouges, haricots pintos et pois chiches en boîte de conserve qui sont classés dans les numéros de classement tarifaire 2005.40.00.00, 2005.51.90.19, 2005.51.90.90, 2005.59.00.00, 2005.80.00.00, 2005.99.11.00, 2005.99.19.00, 2005.99.20.19, 2005.99.20.99, 2005.99.90.15, 2005.99.90.18, 2005.99.90.19, 2005.99.90.98 ou 2005.99.90.99 de la liste des dispositions tarifaires de l’annexe du [Tarif des douanes](../../acts/fr/C-54.011.md), à l’exclusion des marchandises qui respectent l’un ou l’autre des critères suivants :
+>
+> - **a)** elles sont originaires du Canada, du Mexique, du Chili, d’Israël ou d’un autre bénéficiaire de l’ALÉCI, de la Colombie, de la Corée, du Panama, du Pérou, ou d’un pays ou territoire figurant à l’annexe 2 du [Décret imposant une surtaxe sur certaines conserves de légumes](DORS-2026-135.md);
+>
+> - **b)** ce sont des *marchandises occasionnelles*, au sens de l’article 2 du [Règlement visant les personnes autorisées à faire la déclaration en détail de marchandises occasionnelles](DORS-95-418.md);
+>
+> - **c)** elles sont classées dans un numéro tarifaire du Chapitre 98 de la liste des dispositions tarifaires de l'annexe du [Tarif des douanes](../../acts/fr/C-54.011.md), même si elles peuvent autrement être classées dans un numéro de classement tarifaire visé au présent paragraphe;
+>
+> - **d)** ce sont des légumes frais, séchés ou congelés;
+>
+> - **e)** ce sont des plats cuisinés dans lesquels les légumes sont combinés avec des céréales, de la viande, des pâtes alimentaires ou des sauces de telle sorte que les légumes ne sont pas la composante principale de ces plats;
+>
+> - **f)** elles sont constituées de légumes substantiellement transformés en purée, en poudre, en jus, en tartinade, en trempette ou en pâte.
+>
+> **(2)** Maïs, pois, haricots verts, haricots jaunes, mélanges de pois et de carottes, mélanges de légumes, haricots blancs, haricots noirs, haricots rouges, haricots pintos et pois chiches en boîte de conserve qui sont classés dans un numéro tarifaire du Chapitre 99 de la liste des dispositions tarifaires de l’annexe du [Tarif des douanes](../../acts/fr/C-54.011.md) et qui seraient autrement visés au paragraphe (1).
+
+**(2)** L’article 196 de la même liste est abrogé.
+
 ## Modifications récentes
 
 - DORS/2026-156 2026-09-01
@@ -773,3 +797,7 @@ Autorité habilitante: [LOI SUR LES LICENCES D’EXPORTATION ET D’IMPORTATION]
 - DORS/2022-161 2022-06-24
 - DORS/2022-72 2022-03-28
 - DORS/2022-37 2022-03-04
+
+---
+
+[^nbp_81000-2-6374_hq_1793904919]: C.R.C., ch. 604; DORS/89-251, art. 1

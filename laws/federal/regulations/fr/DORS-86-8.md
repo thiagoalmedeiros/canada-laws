@@ -8,18 +8,18 @@ jurisdiction: "federal"
 language: "fr"
 number: "DORS/86-8"
 source_id: "DORS-86-8"
-current_to: "2026-09-03"
+current_to: "2026-11-29"
 last_amended: "2025-12-28"
 in_force: true
 translation: "../en/SOR-86-8.md"
 status: "stable"
-generated: { by: process:canada-laws-federal-converter, at: 2026-09-03T00:00:00Z }
+generated: { by: process:canada-laws-federal-converter, at: 2026-11-29T00:00:00Z }
 sources:
   - id: "justice-xml"
     resource: "https://github.com/justicecanada/laws-lois-xml/blob/main/fra/reglements/DORS-86-8.xml"
     title: "Justice Canada consolidated XML (laws-lois-xml)"
     author: "org:justice-canada"
-    last_modified: "2026-09-03T00:00:00Z"
+    last_modified: "2026-11-29T00:00:00Z"
   - id: "justice-laws"
     resource: "https://laws-lois.justice.gc.ca/fra/reglements/DORS-86-8/"
     title: "Justice Laws Website"
@@ -31,7 +31,7 @@ sources:
 
 *Règlement concernant la fixation du nombre de douzaines d’oeufs qu’un producteur peut commercialiser dans le commerce interprovincial et le commerce d’exportation*
 
-DORS/86-8 · Codification: 2026-09-03 · Dernière modification: 2025-12-28
+DORS/86-8 · Codification: 2026-11-29 · Dernière modification: 2025-12-28
 
 Autorité habilitante: [LOI SUR LES OFFICES DES PRODUITS AGRICOLES](../../acts/fr/F-4.md)
 
@@ -343,6 +343,36 @@ Ottawa, le 13 décembre 1985
 > </tbody>
 > </table>
 
+###### — DORS/2026-236, art. 1
+
+**1** L’annexe 2 du [Règlement de 1986 de l’Office canadien de commercialisation des oeufs sur le contingentement](DORS-86-8.md)[^nbp_81000-2-6339_hq_1790367327] est remplacée par l’annexe 2 figurant à l’annexe du présent règlement.
+
+> ## ANNEXE 2
+>
+> *(articles 2 et paragraphe 7.1(2))*
+>
+> **Limites des contingents de vaccins pour la période commençant le 27 décembre 2026 et se terminant le 25 décembre 2027**
+>
+> <table>
+> <thead>
+> <tr><th>Colonne 1</th><th>Colonne 2</th></tr>
+> <tr><th>Province</th><th>Limite des contingents de vaccin (nombre de douzaines d’œufs)</th></tr>
+> </thead>
+> <tbody>
+> <tr><td>Ontario</td><td>8 871 749</td></tr>
+> <tr><td>Québec</td><td>6 735 477</td></tr>
+> <tr><td>Nouvelle-Écosse</td><td></td></tr>
+> <tr><td>Nouveau-Brunswick</td><td></td></tr>
+> <tr><td>Manitoba</td><td></td></tr>
+> <tr><td>Colombie-Britannique</td><td></td></tr>
+> <tr><td>Île-du-Prince-Édouard</td><td></td></tr>
+> <tr><td>Saskatchewan</td><td></td></tr>
+> <tr><td>Alberta</td><td></td></tr>
+> <tr><td>Terre-Neuve-et-Labrador</td><td></td></tr>
+> <tr><td>Territoires du Nord-Ouest</td><td></td></tr>
+> </tbody>
+> </table>
+
 ## Modifications récentes
 
 - DORS/2025-284 2025-12-28
@@ -361,3 +391,5 @@ Ottawa, le 13 décembre 1985
 [^nbp_DORS_86-8_FR_Order_hq_9337]: S.C. 1970-71-72, c. 65
 
 [^nbp_81000-2-6249_hq_1783324098]: DORS/86-8; DORS/86-411, ann., art. 1
+
+[^nbp_81000-2-6339_hq_1790367327]: DORS/86-8; DORS/86-411, ann., art. 1

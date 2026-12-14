@@ -5,5 +5,5 @@
 
 # Contents
 
-* [Acts](acts/) - 973 EN, 973 FR documents.
-* [Regulations](regulations/) - 4901 EN, 4901 FR documents.
+* [Acts](acts/) - 975 EN, 975 FR documents.
+* [Regulations](regulations/) - 4913 EN, 4913 FR documents.

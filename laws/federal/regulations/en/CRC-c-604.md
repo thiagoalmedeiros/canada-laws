@@ -8,18 +8,18 @@ jurisdiction: "federal"
 language: "en"
 number: "C.R.C., c. 604"
 source_id: "C.R.C.,_c._604"
-current_to: "2026-09-03"
+current_to: "2026-11-29"
 last_amended: "2026-09-01"
 in_force: true
 translation: "../fr/CRC-ch-604.md"
 status: "stable"
-generated: { by: process:canada-laws-federal-converter, at: 2026-09-03T00:00:00Z }
+generated: { by: process:canada-laws-federal-converter, at: 2026-11-29T00:00:00Z }
 sources:
   - id: "justice-xml"
     resource: "https://github.com/justicecanada/laws-lois-xml/blob/main/eng/regulations/C.R.C.,_c._604.xml"
     title: "Justice Canada consolidated XML (laws-lois-xml)"
     author: "org:justice-canada"
-    last_modified: "2026-09-03T00:00:00Z"
+    last_modified: "2026-11-29T00:00:00Z"
   - id: "justice-laws"
     resource: "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._604/"
     title: "Justice Laws Website"
@@ -29,7 +29,7 @@ sources:
 
 # Import Control List
 
-C.R.C., c. 604 · Consolidated: 2026-09-03 · Last amended: 2026-09-01
+C.R.C., c. 604 · Consolidated: 2026-11-29 · Last amended: 2026-09-01
 
 Enabling authority: [EXPORT AND IMPORT PERMITS ACT](../../acts/en/E-19.md)
 
@@ -763,6 +763,30 @@ Enabling authority: [EXPORT AND IMPORT PERMITS ACT](../../acts/en/E-19.md)
 
 \[Repealed, SOR/89-363, s. 3\]
 
+## AMENDMENTS NOT IN FORCE
+
+###### — SOR/2026-240, s. 1
+
+**1** **(1)** The [Import Control List](CRC-c-604.md)[^fn_81000-2-6215_hq_1780413582] is amended by adding the following after item 195:
+
+> **196** **(1)** Canned corn, peas, green beans, wax beans, mixes of peas and carrots, mixed vegetables, white beans, black beans, red beans, pinto beans and chickpeas that are classified under tariff classification No. 2005.40.00.00, 2005.51.90.19, 2005.51.90.90, 2005.59.00.00, 2005.80.00.00, 2005.99.11.00, 2005.99.19.00, 2005.99.20.19, 2005.99.20.99, 2005.99.90.15, 2005.99.90.18, 2005.99.90.19, 2005.99.90.98 or 2005.99.90.99 in the List of Tariff Provisions set out in the schedule to the [Customs Tariff](../../acts/en/C-54.011.md), excluding goods that
+>
+> - **(a)** originate in Canada, Mexico, Chile, Israel or another CIFTA beneficiary, Colombia, Korea, Panama, Peru or a country or territory set out in Schedule 2 to the [Certain Canned Vegetable Goods Surtax Order](SOR-2026-135.md);
+>
+> - **(b)** are *casual goods* as defined in section 2 of the [Persons Authorized to Account for Casual Goods Regulations](SOR-95-418.md);
+>
+> - **(c)** are classified under a tariff item of Chapter 98 of the List of Tariff Provisions set out in the schedule to the [Customs Tariff](../../acts/en/C-54.011.md), even if the goods are otherwise classifiable under a tariff classification number referred to in this subsection;
+>
+> - **(d)** are fresh, dried or frozen vegetables;
+>
+> - **(e)** are ready-to-eat meals or entrées in which the vegetables are combined with grains, meats, pastas or sauces, such that the vegetables are not the primary component of those meals or entrées; or
+>
+> - **(f)** consist of vegetables substantially altered into purées, powders, juices, spreads, dips or pastes.
+>
+> **(2)** Canned corn, peas, green beans, wax beans, mixes of peas and carrots, mixed vegetables, white beans, black beans, red beans, pinto beans and chickpeas that are classified under a tariff item of Chapter 99 of the List of Tariff Provisions set out in the schedule to the [Customs Tariff](../../acts/en/C-54.011.md) and that would otherwise be referred to in subsection (1).
+
+**(2)** Item 196 of this List is repealed.
+
 ## Recent amendments
 
 - SOR/2026-156 2026-09-01
@@ -775,3 +799,7 @@ Enabling authority: [EXPORT AND IMPORT PERMITS ACT](../../acts/en/E-19.md)
 - SOR/2022-161 2022-06-24
 - SOR/2022-72 2022-03-28
 - SOR/2022-37 2022-03-04
+
+---
+
+[^fn_81000-2-6215_hq_1780413582]: C.R.C., c. 604; SOR/89-251, s. 1

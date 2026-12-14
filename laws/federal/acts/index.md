@@ -1,4 +1,4 @@
 # Canada (federal): acts
 
-* [Acts (English)](en/) - 973 documents.
-* [Lois (français)](fr/) - 973 documents.
+* [Acts (English)](en/) - 975 documents.
+* [Lois (français)](fr/) - 975 documents.
